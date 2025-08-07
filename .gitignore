@@ -1,0 +1,20 @@
+# Archivos temporales de editores
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+
+# Archivos ocultos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos sensibles o configuraciones locales (si usás .env más adelante)
+.env
+
+# Logs
+*.log
+
